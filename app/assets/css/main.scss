@@ -1,0 +1,19 @@
+:root {
+  --color-bg:        #FFFFFF;
+  --color-black:     #1A1A1A;
+
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'TT Commons', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-black);
+  -webkit-font-smoothing: antialiased;
+}
