@@ -2,7 +2,7 @@
   <footer class="bg-lavender relative overflow-hidden">
     <div class="container flex min-h-full flex-col justify-between">
       <div class="tracking-wide mt-36">Is there a project?</div>
-      <div class="flex flex-col lg:flex-row justify-between items-start mt-8 flex-1">
+      <div class="flex flex-col lg:flex-row justify-between items-start mt-14 flex-1">
         <div class="max-w-2xl">
           <h1 class="text-[clamp(4rem,10vw,8rem)] font-light leading-[0.75] tracking-tight">
             <span class="block border-b border-black/30 pb-2">Let's work</span>
